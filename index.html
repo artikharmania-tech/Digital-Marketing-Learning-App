@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Marketing Learning App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="app-container">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h1><i class="fas fa-bullhorn"></i> DigiLearn</h1>
+        <p>Marketing Pro</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="nav-item active" data-page="dashboard"><i class="fas fa-chart-line"></i> Dashboard</a>
+        <a href="#" class="nav-item" data-page="seo"><i class="fas fa-search"></i> SEO Tutorials</a>
+        <a href="#" class="nav-item" data-page="social"><i class="fas fa-share-alt"></i> Social Media</a>
+        <a href="#" class="nav-item" data-page="email"><i class="fas fa-envelope"></i> Email Marketing</a>
+        <a href="#" class="nav-item" data-page="googleads"><i class="fas fa-ad"></i> Google Ads</a>
+        <a href="#" class="nav-item" data-page="certifications"><i class="fas fa-certificate"></i> Certifications</a>
+        <a href="#" class="nav-item" data-page="quizzes"><i class="fas fa-question-circle"></i> Daily Quizzes</a>
+        <a href="#" class="nav-item" data-page="progress"><i class="fas fa-tasks"></i> Progress</a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="streak-display">
+          <i class="fas fa-fire"></i> <span id="streakCount">0</span> day streak
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="mainContent">
+      <!-- Dashboard -->
+      <section class="page active" id="page-dashboard">
+        <div class="page-header">
+          <h2>Dashboard</h2>
+          <p>Welcome back! Continue your marketing journey.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <i class="fas fa-book-reader"></i>
+            <div>
+              <h3 id="lessonsCompleted">0</h3>
+              <p>Lessons Done</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-trophy"></i>
+            <div>
+              <h3 id="quizzesPassed">0</h3>
+              <p>Quizzes Passed</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-fire"></i>
+            <div>
+              <h3 id="dashStreak">0</h3>
+              <p>Day Streak</p>
+            </div>
+          </div>
+          <div class="stat-card">
+            <i class="fas fa-certificate"></i>
+            <div>
+              <h3 id="certificationsEarned">0</h3>
+              <p>Certificates</p>
+            </div>
+          </div>
+        </div>
+        <div class="section-card">
+          <h3>Pick up where you left off</h3>
+          <div id="continueLearning">Complete a lesson to track progress!</div>
+        </div>
+        <div class="section-card">
+          <h3>Today's Tip</h3>
+          <p id="dailyTip">Loading tip...</p>
+        </div>
+      </section>
+
+      <!-- SEO Tutorials -->
+      <section class="page" id="page-seo">
+        <div class="page-header">
+          <h2><i class="fas fa-search"></i> SEO Tutorials</h2>
+          <p>Master Search Engine Optimization</p>
+        </div>
+        <div class="lessons-grid">
+          <div class="lesson-card" data-lesson="seo1" data-category="seo">
+            <h3>Keyword Research</h3>
+            <p>Learn how to find profitable keywords using tools like Google Keyword Planner.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="seo2" data-category="seo">
+            <h3>On-Page SEO</h3>
+            <p>Optimize title tags, meta descriptions, headers, and content structure.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="seo3" data-category="seo">
+            <h3>Off-Page SEO</h3>
+            <p>Build backlinks and improve domain authority for better rankings.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="seo4" data-category="seo">
+            <h3>Technical SEO</h3>
+            <p>Master site speed, mobile-friendliness, crawlability, and structured data.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Social Media Marketing -->
+      <section class="page" id="page-social">
+        <div class="page-header">
+          <h2><i class="fas fa-share-alt"></i> Social Media Marketing</h2>
+          <p>Dominate social platforms</p>
+        </div>
+        <div class="lessons-grid">
+          <div class="lesson-card" data-lesson="social1" data-category="social">
+            <h3>Facebook & Instagram Ads</h3>
+            <p>Create compelling ad campaigns on Meta platforms.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="social2" data-category="social">
+            <h3>LinkedIn Marketing</h3>
+            <p>Leverage LinkedIn for B2B lead generation and branding.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="social3" data-category="social">
+            <h3>TikTok & Short-form Content</h3>
+            <p>Create viral short-form video content strategy.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="social4" data-category="social">
+            <h3>Content Calendar Planning</h3>
+            <p>Plan and schedule content for consistent posting.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Email Marketing -->
+      <section class="page" id="page-email">
+        <div class="page-header">
+          <h2><i class="fas fa-envelope"></i> Email Marketing</h2>
+          <p>Build and nurture your email list</p>
+        </div>
+        <div class="lessons-grid">
+          <div class="lesson-card" data-lesson="email1" data-category="email">
+            <h3>List Building Strategies</h3>
+            <p>Grow your email list with lead magnets and opt-in forms.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="email2" data-category="email">
+            <h3>Email Copywriting</h3>
+            <p>Write subject lines and body copy that converts.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="email3" data-category="email">
+            <h3>Automation & Sequences</h3>
+            <p>Set up drip campaigns and automated workflows.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="email4" data-category="email">
+            <h3>A/B Testing & Analytics</h3>
+            <p>Test subject lines, content, and optimize open rates.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Google Ads -->
+      <section class="page" id="page-googleads">
+        <div class="page-header">
+          <h2><i class="fas fa-ad"></i> Google Ads</h2>
+          <p>Run profitable ad campaigns</p>
+        </div>
+        <div class="lessons-grid">
+          <div class="lesson-card" data-lesson="ads1" data-category="googleads">
+            <h3>Search Campaigns</h3>
+            <p>Set up and optimize Google Search ad campaigns.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="ads2" data-category="googleads">
+            <h3>Display Advertising</h3>
+            <p>Create visual banner ads and reach audiences across the web.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="ads3" data-category="googleads">
+            <h3>Keyword Bidding Strategy</h3>
+            <p>Master bidding strategies: CPC, CPM, and automated bidding.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+          <div class="lesson-card" data-lesson="ads4" data-category="googleads">
+            <h3>Conversion Tracking</h3>
+            <p>Set up conversion tracking and measure ROAS effectively.</p>
+            <span class="lesson-status"></span>
+            <button class="btn btn-start">Start Lesson</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Certifications -->
+      <section class="page" id="page-certifications">
+        <div class="page-header">
+          <h2><i class="fas fa-certificate"></i> Certifications</h2>
+          <p>Earn certificates by completing all lessons in a category</p>
+        </div>
+        <div class="cert-grid">
+          <div class="cert-card" data-cert="seo">
+            <i class="fas fa-search"></i>
+            <h3>SEO Specialist</h3>
+            <p>Complete all 4 SEO lessons</p>
+            <div class="cert-progress"><span></span></div>
+            <span class="cert-status">Not earned</span>
+          </div>
+          <div class="cert-card" data-cert="social">
+            <i class="fas fa-share-alt"></i>
+            <h3>Social Media Pro</h3>
+            <p>Complete all 4 Social Media lessons</p>
+            <div class="cert-progress"><span></span></div>
+            <span class="cert-status">Not earned</span>
+          </div>
+          <div class="cert-card" data-cert="email">
+            <i class="fas fa-envelope"></i>
+            <h3>Email Marketing Expert</h3>
+            <p>Complete all 4 Email lessons</p>
+            <div class="cert-progress"><span></span></div>
+            <span class="cert-status">Not earned</span>
+          </div>
+          <div class="cert-card" data-cert="googleads">
+            <i class="fas fa-ad"></i>
+            <h3>Google Ads Master</h3>
+            <p>Complete all 4 Google Ads lessons</p>
+            <div class="cert-progress"><span></span></div>
+            <span class="cert-status">Not earned</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Daily Quizzes -->
+      <section class="page" id="page-quizzes">
+        <div class="page-header">
+          <h2><i class="fas fa-question-circle"></i> Daily Quizzes</h2>
+          <p>Test your knowledge every day!</p>
+        </div>
+        <div class="quiz-container">
+          <div id="quizSetup">
+            <h3>Choose a topic to quiz yourself</h3>
+            <div class="quiz-topic-grid">
+              <button class="quiz-topic-btn" data-topic="seo">SEO</button>
+              <button class="quiz-topic-btn" data-topic="social">Social Media</button>
+              <button class="quiz-topic-btn" data-topic="email">Email Marketing</button>
+              <button class="quiz-topic-btn" data-topic="googleads">Google Ads</button>
+              <button class="quiz-topic-btn" data-topic="mixed">Mixed</button>
+            </div>
+          </div>
+          <div id="quizActive" class="hidden">
+            <div class="quiz-header">
+              <span id="quizQuestionNum">1/5</span>
+              <span id="quizTimer">0:00</span>
+              <span id="quizScore">Score: 0</span>
+            </div>
+            <div class="quiz-question" id="quizQuestion">Question here</div>
+            <div class="quiz-options" id="quizOptions"></div>
+            <button class="btn btn-next hidden" id="quizNextBtn">Next <i class="fas fa-arrow-right"></i></button>
+          </div>
+          <div id="quizResult" class="hidden">
+            <i class="fas fa-trophy" id="resultIcon"></i>
+            <h3 id="resultTitle">Great job!</h3>
+            <p id="resultText">You scored 4/5!</p>
+            <button class="btn" id="quizRetryBtn">Try Again</button>
+            <button class="btn btn-secondary" id="quizBackBtn">Back to Topics</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Progress -->
+      <section class="page" id="page-progress">
+        <div class="page-header">
+          <h2><i class="fas fa-tasks"></i> Progress</h2>
+          <p>Track your learning journey</p>
+        </div>
+        <div class="progress-overview">
+          <div class="progress-bar-container">
+            <h3>Overall Progress</h3>
+            <div class="progress-bar">
+              <div class="progress-fill" id="overallProgressFill" style="width:0%"></div>
+            </div>
+            <p id="overallProgressText">0% complete</p>
+          </div>
+        </div>
+        <div class="progress-details">
+          <div class="progress-category">
+            <h4><i class="fas fa-search"></i> SEO</h4>
+            <div class="progress-bar small"><div class="progress-fill" id="prog-seo" style="width:0%"></div></div>
+            <span id="prog-seo-text">0/4</span>
+          </div>
+          <div class="progress-category">
+            <h4><i class="fas fa-share-alt"></i> Social Media</h4>
+            <div class="progress-bar small"><div class="progress-fill" id="prog-social" style="width:0%"></div></div>
+            <span id="prog-social-text">0/4</span>
+          </div>
+          <div class="progress-category">
+            <h4><i class="fas fa-envelope"></i> Email Marketing</h4>
+            <div class="progress-bar small"><div class="progress-fill" id="prog-email" style="width:0%"></div></div>
+            <span id="prog-email-text">0/4</span>
+          </div>
+          <div class="progress-category">
+            <h4><i class="fas fa-ad"></i> Google Ads</h4>
+            <div class="progress-bar small"><div class="progress-fill" id="prog-googleads" style="width:0%"></div></div>
+            <span id="prog-googleads-text">0/4</span>
+          </div>
+        </div>
+        <div class="section-card">
+          <h3>Quiz History</h3>
+          <div id="quizHistory">No quizzes taken yet.</div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lesson Modal -->
+    <div class="modal-overlay hidden" id="lessonModal">
+      <div class="modal-content lesson-modal">
+        <button class="modal-close" id="lessonModalClose">&times;</button>
+        <div id="lessonContent"></div>
+        <button class="btn btn-complete" id="completeLessonBtn">Mark as Complete</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
